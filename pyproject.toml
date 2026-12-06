@@ -9,6 +9,7 @@ authors = [
 requires-python = ">=3.11"
 dependencies = [
     "aiogram>=3.34.0",
+    "python-dotenv>=1.2.4",
 ]
 
 [project.scripts]
@@ -20,3 +21,6 @@ build-backend = "uv_build"
 
 [tool.uv]
 package = false
+
+[dependency-groups]
+dev = []
