@@ -17,7 +17,7 @@ async def create_offer(callback: CallbackQuery) -> None:
 
 Бот подготовит предложение со ссылкой, которой можно поделиться.
 
-👇 Выбери свою роль:
+👇 Выбери свою сторону:
         """,
         reply_markup=get_create_offer_keyboard()
     )
